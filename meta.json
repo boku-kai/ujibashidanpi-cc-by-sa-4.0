@@ -1,0 +1,24 @@
+{
+ "id": "w067",
+ "repo": "ujibashidanpi-cc-by-sa-4.0",
+ "repository": "https://github.com/boku-kai/ujibashidanpi-cc-by-sa-4.0",
+ "title": "宇治橋断碑",
+ "writer": "",
+ "script": "楷書",
+ "era": "飛鳥",
+ "country": "日本",
+ "license": {
+  "images": "CC BY-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ujibashi_Danpi_1993_Sep.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "ReijiYamashina777",
+  "credit": ""
+ }
+}
